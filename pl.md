@@ -8,10 +8,10 @@ lang: pl
 # Polityka prywatności
 
 **Super Blocks AR** (pakiet `com.superblocks.ar`), gra na Meta Quest 3 i Meta Quest 3S
-Data wejścia w życie: 2026-11-12
+Data wejścia w życie: 2026-12-11
 
 ## 1. Kim jesteśmy
-Aplikację wydaje **Dantek Solution Mateusz Czardybon** (twórca: Mateusz Czardybon), dalej „my”.
+Aplikację wydaje **Dantek Solutions Mateusz Czardybon** (twórca: Mateusz Czardybon), dalej „my”.
 Kontakt w sprawach prywatności i wniosków o dane: **mateusz.czardybon@gmail.com**
 
 Polityka dotyczy aplikacji Super Blocks AR na Meta Quest, nie strony internetowej.
@@ -58,7 +58,7 @@ Nie sprzedajemy danych, nie udostępniamy ich i nie używamy analityki, reklam a
 - W zależności od miejsca zamieszkania (np. UE/EOG, RODO) przysługuje Ci też prawo dostępu, sprostowania, usunięcia, ograniczenia przetwarzania, sprzeciwu i przenoszenia danych oraz prawo skargi do organu ochrony danych (w Polsce: Prezes Urzędu Ochrony Danych Osobowych). Aby z nich skorzystać, napisz na powyższy adres e-mail.
 
 ## 8. Dzieci
-Aplikacja jest przeznaczona dla osób w wieku 13 lat i starszych. Świadomie nie zbieramy danych od dzieci poniżej 13 lat. Jeśli uważasz, że dziecko poniżej 13 lat korzystało z tabeli wyników, napisz do nas, a wpis zostanie usunięty. Korzystanie z Meta Quest przez młodsze osoby podlega zasadom wiekowym Meta.
+Aplikacja ma ocenę dla wszystkich grup wiekowych (PEGI 3, ESRB Everyone). Sama nie zbiera żadnych danych osobowych, także od dzieci. Jedyne dane, które opuszczają headset, to opcjonalny wpis do tabeli wyników opisany w punkcie 4, wysyłany przez konto Meta gracza i podlegający zasadom wiekowym oraz ustawieniom konta Meta. Jeśli jesteś rodzicem lub opiekunem i chcesz usunąć wpis dziecka z tabeli wyników, napisz do nas, a wpis zostanie usunięty.
 
 ## 9. Bezpieczeństwo
 Sami przetwarzamy prawie nic: dane zostają na headsecie albo trafiają tylko do Meta przez Platform SDK.
@@ -67,4 +67,4 @@ Sami przetwarzamy prawie nic: dane zostają na headsecie albo trafiają tylko do
 Jeśli zmieni się sposób obsługi danych (np. nowa funkcja online), zaktualizujemy tę stronę i datę wejścia w życie przed wydaniem zmiany. Istotne zmiany zaznaczymy też w opisie sklepu lub notatkach wydania.
 
 ## 11. Kontakt
-**Dantek Solution Mateusz Czardybon**, e-mail: **mateusz.czardybon@gmail.com**
+**Dantek Solutions Mateusz Czardybon**, e-mail: **mateusz.czardybon@gmail.com**

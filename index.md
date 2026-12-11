@@ -8,10 +8,10 @@ lang: en
 # Privacy Policy
 
 **Super Blocks AR** (package `com.superblocks.ar`), a game for Meta Quest 3 and Meta Quest 3S
-Effective date: 2026-11-12
+Effective date: 2026-12-11
 
 ## 1. Who we are
-The app is published by **Dantek Solution Mateusz Czardybon** (developer: Mateusz Czardybon), referred to as "we".
+The app is published by **Dantek Solutions Mateusz Czardybon** (developer: Mateusz Czardybon), referred to as "we".
 Contact for privacy questions and data requests: **mateusz.czardybon@gmail.com**
 
 This policy covers the Super Blocks AR app on Meta Quest. It is not about a website.
@@ -58,7 +58,7 @@ We do not sell your data, do not share it, and use no analytics, advertising or 
 - Depending on where you live (for example the EU/EEA under the GDPR), you may also have the right of access, rectification, erasure, restriction, objection and portability, and the right to complain to your data protection authority (in Poland: the President of the Personal Data Protection Office, UODO). To use these rights, write to the e-mail above.
 
 ## 8. Children
-The app is rated for users aged 13 and over. We do not knowingly collect data from children under 13. If you believe a child under 13 used the leaderboard, contact us and we will have the entry removed. Use of Meta Quest by young users is governed by Meta's own age rules.
+The app is rated for all ages (PEGI 3, ESRB Everyone). It collects no personal data of its own from anyone, including children. The only data that leaves the headset is the optional leaderboard entry described in section 4, which is sent through the player's Meta account and is governed by Meta's own age rules and account settings. If you are a parent or guardian and want a child's leaderboard entry removed, contact us and we will have it removed.
 
 ## 9. Security
 We process almost nothing ourselves: data stays on your headset or goes only to Meta through the Platform SDK.
@@ -67,4 +67,4 @@ We process almost nothing ourselves: data stays on your headset or goes only to 
 If the app's data handling changes (for example a new online feature), we will update this page and the effective date before the change ships. Material changes will also be mentioned in the store listing or release notes.
 
 ## 11. Contact
-**Dantek Solution Mateusz Czardybon**, e-mail: **mateusz.czardybon@gmail.com**
+**Dantek Solutions Mateusz Czardybon**, e-mail: **mateusz.czardybon@gmail.com**
