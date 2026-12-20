@@ -3,7 +3,7 @@ title: Privacy Policy - Super Blocks AR
 lang: en
 ---
 
-[Polski](pl.html)
+[Polski](pl.html) · [Español](es.html)
 
 # Privacy Policy
 

@@ -3,7 +3,7 @@ title: Polityka prywatności - Super Blocks AR
 lang: pl
 ---
 
-[English](./)
+[English](./) · [Español](es.html)
 
 # Polityka prywatności
 
