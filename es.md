@@ -18,7 +18,7 @@ Esta política se refiere a la aplicación Super Blocks AR en Meta Quest. No tra
 
 ## 2. Resumen
 - No tenemos cuentas, anuncios, analítica, seguimiento ni servidor propio.
-- No vendemos ni compartimos tus datos. No usamos encargados de tratamiento de terceros. Meta Platforms es el proveedor de la plataforma (véase la sección 6).
+- No vendemos ni compartimos tus datos. No recurrimos a terceros como encargados del tratamiento. Meta Platforms es el proveedor de la plataforma y el único destinatario de los datos de la tabla de clasificación (véase la sección 6).
 - La aplicación nunca graba audio ni vídeo y nunca lee las imágenes de la cámara del visor.
 - El escaneo de la habitación y los datos de seguimiento de manos y cabeza se procesan solo en el visor y nunca salen de él.
 - Los únicos datos que salen del visor son tu puntuación y el nombre de la tabla para la tabla de clasificación online opcional, enviados a Meta mediante el Meta Platform SDK (sección 4).
@@ -39,9 +39,9 @@ Tras una partida terminada (no en el modo Zen), la aplicación envía a la tabla
 - tu puntuación, y
 - el nombre de la tabla, que es solo la dificultad (`sb_spokojny`, `sb_normalny`, `sb_szybki`).
 
-Para mostrar la pantalla de récords, la aplicación lee de Meta, cuando hace falta, las posiciones, puntuaciones y nombres visibles de otros jugadores y de tus amigos de Meta. Esto se conserva solo en memoria mientras la pantalla está visible. La aplicación nunca lo guarda ni lo transmite a nadie.
-La aplicación usa estas funciones del Meta Platform SDK: User ID, User Profile y Followers (amigos). No se envía ningún escaneo de habitación, imagen de cámara, seguimiento de manos ni otros datos, y no añadimos nada a la entrada.
-El Meta Platform SDK integrado en la aplicación se comunica con los servidores de Meta para enviar y leer los datos de la tabla. La propia aplicación no contacta con ningún otro servidor y no operamos ningún servidor propio. Si no tiene conexión o el servicio de Meta no está disponible, la puntuación espera en una cola privada del visor y se envía más tarde. Tu mejor puntuación local siempre se guarda.
+Para mostrar la pantalla de récords, la aplicación lee de Meta, cuando hace falta, las posiciones, puntuaciones y nombres visibles de otros jugadores y de tus amigos de Meta. Estos datos se mantienen únicamente en memoria mientras la pantalla está visible. La aplicación nunca los guarda ni los transmite a nadie.
+La aplicación usa estas funciones del Meta Platform SDK: User ID, User Profile y Followers (amigos). No se envía ningún escaneo de habitación, imagen de cámara, seguimiento de manos ni otros datos, y no añadimos ningún otro dato a la entrada.
+El Meta Platform SDK integrado en la aplicación se comunica con los servidores de Meta para enviar y leer los datos de la tabla. La propia aplicación no contacta con ningún otro servidor y no operamos ningún servidor propio. Si no tienes conexión o el servicio de Meta no está disponible, la puntuación queda almacenada en una cola local del visor y se envía más tarde. Tu mejor puntuación local siempre se guarda.
 Finalidad: mostrar clasificaciones. Base jurídica (RGPD, donde se aplique): ejecución del servicio que tú solicitaste (art. 6.1.b); puedes evitarlo no terminando partidas en los modos online o jugando en Zen, que no envía nada.
 Meta trata los datos de la tabla según sus propios términos y su política de privacidad; nosotros no recibimos copia de ellos y no los guardamos en ningún servidor nuestro.
 
@@ -55,10 +55,10 @@ No vendemos tus datos, no los compartimos y no usamos analítica, publicidad ni 
 ## 7. Tus derechos y cómo solicitar la eliminación
 - **Datos locales** (ajustes, puntuaciones, skins, posición del tablero): desinstala la aplicación o borra el almacenamiento en los ajustes del visor. Nunca recibimos estos datos, por lo que no podemos verlos ni borrarlos por ti.
 - **Entradas de la tabla**: envía un correo a **mateusz.czardybon@gmail.com** con el asunto "Super Blocks AR data request" e indica qué entrada eliminar (nombre de la tabla, puntuación aproximada y fecha; no envíes contraseñas). Responderemos en un plazo de 30 días y eliminaremos la entrada, o pediremos a Meta que lo haga, con las herramientas que Meta ofrece a los desarrolladores. También puedes gestionar tu cuenta de Meta y los datos de la aplicación en los ajustes de tu cuenta de Meta.
-- Según donde vivas (por ejemplo, en la UE/EEE conforme al RGPD), también puedes tener derecho de acceso, rectificación, supresión, limitación, oposición y portabilidad, y derecho a presentar una reclamación ante tu autoridad de protección de datos (en Polonia: el Presidente de la Oficina de Protección de Datos Personales, UODO). Para ejercer estos derechos, escribe al correo indicado arriba.
+- Según tu lugar de residencia (por ejemplo, en la UE/EEE conforme al RGPD), también puedes tener derecho de acceso, rectificación, supresión, limitación, oposición y portabilidad, y derecho a presentar una reclamación ante tu autoridad de protección de datos (en Polonia: el Presidente de la Oficina de Protección de Datos Personales, UODO). Para ejercer estos derechos, escribe al correo indicado arriba.
 
 ## 8. Menores
-La aplicación está clasificada para todas las edades (PEGI 3, ESRB Everyone). No recoge datos personales propios de nadie, incluidos los menores. Los únicos datos que salen del visor son la entrada opcional de la tabla descrita en la sección 4, que se envía a través de la cuenta de Meta del jugador y se rige por las normas de edad y los ajustes de cuenta de Meta. Si eres padre, madre o tutor y quieres que se elimine la entrada de un menor, contáctanos y haremos que se elimine.
+La aplicación está clasificada para todas las edades (PEGI 3, ESRB Everyone). La aplicación no recopila por sí misma datos personales de nadie, incluidos los menores. Los únicos datos que salen del visor son la entrada opcional de la tabla descrita en la sección 4, que se envía a través de la cuenta de Meta del jugador y se rige por las normas de edad y los ajustes de cuenta de Meta. Si eres padre, madre o tutor y quieres que se elimine la entrada de un menor, contáctanos y haremos que se elimine.
 
 ## 9. Seguridad
 Casi no procesamos nada nosotros mismos: los datos permanecen en tu visor o van solo a Meta mediante el Platform SDK.
