@@ -8,20 +8,21 @@ lang: es
 # Política de privacidad
 
 **Super Blocks AR** (paquete `com.superblocks.ar`), un juego para Meta Quest 3 y Meta Quest 3S
-Fecha de entrada en vigor: 2026-12-11
+Fecha de entrada en vigor: 2026-12-23
 
 ## 1. Quiénes somos
 La aplicación la publica **Dantek Solutions Mateusz Czardybon** (desarrollador: Mateusz Czardybon), en adelante "nosotros".
-Contacto para preguntas de privacidad y solicitudes sobre datos: **mateusz.czardybon@gmail.com**
+Contacto para preguntas de privacidad y solicitudes de eliminación de datos: **mateusz.czardybon@gmail.com**
 
 Esta política se refiere a la aplicación Super Blocks AR en Meta Quest. No trata de ningún sitio web.
 
 ## 2. Resumen
 - No tenemos cuentas, anuncios, analítica, seguimiento ni servidor propio.
-- No vendemos ni compartimos tus datos. No recurrimos a terceros como encargados del tratamiento. Meta Platforms es el proveedor de la plataforma y el único destinatario de los datos de la tabla de clasificación (véase la sección 6).
+- No vendemos ni compartimos tus datos. No recurrimos a terceros como encargados del tratamiento. Meta Platforms es el proveedor de la plataforma (véase la sección 6).
 - La aplicación nunca graba audio ni vídeo y nunca lee las imágenes de la cámara del visor.
 - El escaneo de la habitación y los datos de seguimiento de manos y cabeza se procesan solo en el visor y nunca salen de él.
-- Los únicos datos que salen del visor son tu puntuación y el nombre de la tabla para la tabla de clasificación online opcional, enviados a Meta mediante el Meta Platform SDK (sección 4).
+- La aplicación usa tres funciones de la plataforma Meta Horizon: **User ID**, **User Profile** y **Friends** (amigos). Se usan solo para la tabla de clasificación online y los logros (sección 4). Nunca copiamos estos datos a un servidor propio.
+- Puedes pedirnos en cualquier momento que eliminemos tus datos (sección 7).
 
 ## 3. Datos procesados solo en tu visor
 | Datos | Qué y para qué | ¿Se guardan? | ¿Salen del dispositivo? |
@@ -34,34 +35,51 @@ Esta política se refiere a la aplicación Super Blocks AR en Meta Quest. No tra
 La aplicación no accede a las imágenes de la cámara. El passthrough (ver tu habitación) lo dibuja el sistema Quest, no la aplicación.
 La aplicación no graba audio. La versión de lanzamiento no solicita el permiso del micrófono.
 
-## 4. Tabla de clasificación online (los únicos datos que salen del visor)
-Tras una partida terminada (no en el modo Zen), la aplicación envía a la tabla de Meta Horizon, mediante el Meta Platform SDK y tu propia cuenta de Meta:
-- tu puntuación, y
-- el nombre de la tabla, que es solo la dificultad (`sb_spokojny`, `sb_normalny`, `sb_szybki`).
+## 4. Datos de la plataforma Meta Horizon (tabla de clasificación y logros)
+La aplicación usa el Meta Platform SDK, con la sesión iniciada en tu propia cuenta de Meta. La tabla enumera todos los datos de usuario que la aplicación maneja a través de él.
 
-Para mostrar la pantalla de récords, la aplicación lee de Meta, cuando hace falta, las posiciones, puntuaciones y nombres visibles de otros jugadores y de tus amigos de Meta. Estos datos se mantienen únicamente en memoria mientras la pantalla está visible. La aplicación nunca los guarda ni los transmite a nadie.
-La aplicación usa estas funciones del Meta Platform SDK: User ID, User Profile y Followers (amigos). No se envía ningún escaneo de habitación, imagen de cámara, seguimiento de manos ni otros datos, y no añadimos ningún otro dato a la entrada.
-El Meta Platform SDK integrado en la aplicación se comunica con los servidores de Meta para enviar y leer los datos de la tabla. La propia aplicación no contacta con ningún otro servidor y no operamos ningún servidor propio. Si no tienes conexión o el servicio de Meta no está disponible, la puntuación queda almacenada en una cola local del visor y se envía más tarde. Tu mejor puntuación local siempre se guarda.
-Finalidad: mostrar clasificaciones. Base jurídica (RGPD, donde se aplique): ejecución del servicio que tú solicitaste (art. 6.1.b); puedes evitarlo no terminando partidas en los modos online o jugando en Zen, que no envía nada.
-Meta trata los datos de la tabla según sus propios términos y su política de privacidad; nosotros no recibimos copia de ellos y no los guardamos en ningún servidor nuestro.
+| Función de la plataforma | Datos concretos | Cómo los usa la aplicación | ¿Los guardamos? |
+|---|---|---|---|
+| **User ID** | Tu ID de usuario de Meta y los ID de los jugadores que aparecen en una tabla de clasificación | Vincular tu puntuación y tus logros a tu cuenta de Meta; resaltar tu propia fila en la pantalla de Puntuaciones | No. Solo en memoria mientras se muestra la pantalla de Puntuaciones |
+| **User Profile** | Nombre visible (nombre de usuario de Meta) tuyo y de los jugadores de la tabla | Mostrar los nombres junto a la posición y la puntuación en la pantalla de Puntuaciones | No. Solo en memoria mientras se muestra la pantalla de Puntuaciones |
+| **Friends** | Cuáles de los jugadores de la tabla son tus amigos de Meta (su ID, nombre visible, puntuación y posición) | La vista "Amigos" de la tabla y el icono de amigo en la pantalla de Puntuaciones | No. Solo en memoria mientras se muestra la pantalla de Puntuaciones |
+
+Lo que la aplicación **envía** a Meta:
+- **Puntuación de la tabla**: tras una ronda terminada (no en modo Zen), tu puntuación y el nombre de la tabla, que es solo la dificultad (`sb_spokojny`, `sb_normalny`, `sb_szybki`). Finalidad: clasificar tu puntuación frente a otros jugadores.
+- **Logros desbloqueados**: el nombre de un logro cuando lo consigues (por ejemplo, "termina 50 rondas en la mesa"); la aplicación también lee qué logros ya has desbloqueado. Finalidad: mostrar y conservar tus logros en tu cuenta de Meta.
+
+No se envía nada más: ni el escaneo de la habitación, ni la cámara, ni datos de manos, cabeza, ubicación o dispositivo, y no añadimos nada a estas entradas. No usamos estos datos para publicidad, perfilado, analítica ni ningún otro fin que la tabla de clasificación y los logros, y nunca los vendemos, compartimos ni combinamos con otros datos.
+
+El Meta Platform SDK integrado en la aplicación se comunica con los servidores de Meta para enviar y leer estos datos. La aplicación en sí no se conecta a ningún otro servidor y no tenemos servidor propio. Sin conexión, una puntuación o un logro pendiente espera en una cola privada en el visor (solo contiene la puntuación, el nombre de la tabla o el nombre del logro) y se envía más tarde. Tu mejor puntuación local siempre se guarda.
+Base jurídica (RGPD, cuando se aplique): la prestación del servicio que solicitas (art. 6, apartado 1, letra b). Puedes evitar el envío de puntuaciones jugando en Zen, que no envía nada a la tabla.
+Meta guarda las entradas de la tabla y los logros según sus propias condiciones y política de privacidad; no recibimos ninguna copia ni la conservamos.
 
 ## 5. Cuánto tiempo se conservan los datos
-- Datos locales: hasta que desinstales la aplicación o borres tus datos.
-- Entradas de la tabla: las conserva Meta en la tabla de Meta Horizon hasta que se eliminen (véase la sección 7). Nosotros no guardamos copia.
+- Datos locales en el visor (incluida la cola sin conexión): hasta que se envían, hasta que desinstalas la aplicación o borras sus datos.
+- User ID, nombres visibles y datos de amigos: solo en memoria mientras la pantalla de Puntuaciones está abierta; se descartan al salir de ella o cerrar la aplicación.
+- Entradas de la tabla y logros: Meta los conserva en tu cuenta de Meta hasta que se eliminen (sección 7). No tenemos copia.
 
-## 6. Cesión y encargados
-No vendemos tus datos, no los compartimos y no usamos analítica, publicidad ni otros encargados. El único destinatario es Meta Platforms (proveedor de la plataforma y operador de la tabla; el Meta Platform SDK de la aplicación se conecta a los servidores de Meta), según los términos y la política de privacidad de Meta.
+## 6. Comunicación de datos y encargados del tratamiento
+No vendemos tus datos, no los compartimos y no usamos analítica, publicidad ni otros encargados del tratamiento. El único destinatario es Meta Platforms (proveedor de la plataforma y operador de la tabla de clasificación y los logros; el Meta Platform SDK de la aplicación se conecta a los servidores de Meta), conforme a sus propias condiciones y política de privacidad.
 
-## 7. Tus derechos y cómo solicitar la eliminación
-- **Datos locales** (ajustes, puntuaciones, skins, posición del tablero): desinstala la aplicación o borra el almacenamiento en los ajustes del visor. Nunca recibimos estos datos, por lo que no podemos verlos ni borrarlos por ti.
-- **Entradas de la tabla**: envía un correo a **mateusz.czardybon@gmail.com** con el asunto "Super Blocks AR data request" e indica qué entrada eliminar (nombre de la tabla, puntuación aproximada y fecha; no envíes contraseñas). Responderemos en un plazo de 30 días y eliminaremos la entrada, o pediremos a Meta que lo haga, con las herramientas que Meta ofrece a los desarrolladores. También puedes gestionar tu cuenta de Meta y los datos de la aplicación en los ajustes de tu cuenta de Meta.
-- Según tu lugar de residencia (por ejemplo, en la UE/EEE conforme al RGPD), también puedes tener derecho de acceso, rectificación, supresión, limitación, oposición y portabilidad, y derecho a presentar una reclamación ante tu autoridad de protección de datos (en Polonia: el Presidente de la Oficina de Protección de Datos Personales, UODO). Para ejercer estos derechos, escribe al correo indicado arriba.
+## 7. Cómo solicitar la eliminación de tus datos
+**Por correo (todo lo que esta aplicación ha enviado a Meta):** escribe a **mateusz.czardybon@gmail.com** con el asunto **"Super Blocks AR - delete my data"** e indica tu nombre de usuario de Meta (nombre visible) para que podamos encontrar tus entradas. No envíes contraseñas. Nosotros:
+1. confirmaremos la recepción en un plazo de 7 días,
+2. eliminaremos tus entradas de todas las tablas de clasificación de Super Blocks AR y, cuando las herramientas de Meta para desarrolladores lo permitan, restableceremos tus logros de Super Blocks AR, usando las herramientas que Meta ofrece a los desarrolladores,
+3. confirmaremos que se ha completado en un plazo de 30 días desde tu solicitud.
+No conservamos ninguna otra copia de tus datos, así que no queda nada más en nuestro lado. El correo de la solicitud solo se conserva el tiempo necesario para tramitarla y responder.
+
+**En el visor (datos locales):** desinstala la aplicación o borra su almacenamiento en los ajustes de aplicaciones del visor. Esto elimina los ajustes, las puntuaciones locales, los skins, la posición del tablero y la cola sin conexión. Nunca recibimos estos datos.
+
+**A través de Meta:** también puedes gestionar o eliminar tu cuenta de Meta y los datos que Meta guarda sobre ti en los ajustes de tu cuenta de Meta (accountscenter.meta.com) y en el centro de privacidad de Meta.
+
+Según tu lugar de residencia (por ejemplo, en la UE/EEE conforme al RGPD), también puedes tener derecho de acceso, rectificación, supresión, limitación, oposición y portabilidad, y derecho a presentar una reclamación ante tu autoridad de protección de datos (en Polonia: el Presidente de la Oficina de Protección de Datos Personales, UODO). Para ejercer estos derechos, escribe al correo indicado arriba.
 
 ## 8. Menores
-La aplicación está clasificada para todas las edades (PEGI 3, ESRB Everyone). La aplicación no recopila por sí misma datos personales de nadie, incluidos los menores. Los únicos datos que salen del visor son la entrada opcional de la tabla descrita en la sección 4, que se envía a través de la cuenta de Meta del jugador y se rige por las normas de edad y los ajustes de cuenta de Meta. Si eres padre, madre o tutor y quieres que se elimine la entrada de un menor, contáctanos y haremos que se elimine.
+La aplicación está clasificada para todas las edades (PEGI 3, ESRB Everyone). La aplicación no recopila por sí misma datos personales de nadie, incluidos los menores. Los únicos datos que salen del visor son los de la tabla de clasificación y los logros descritos en la sección 4, enviados a través de la cuenta de Meta del jugador y regidos por las normas de edad y los ajustes de cuenta de Meta. Si eres padre, madre o tutor y quieres que se eliminen los datos de un menor, usa el correo de la sección 7.
 
 ## 9. Seguridad
-Casi no procesamos nada nosotros mismos: los datos permanecen en tu visor o van solo a Meta mediante el Platform SDK.
+Casi no procesamos nada nosotros mismos: los datos permanecen en tu visor o van solo a Meta mediante el Platform SDK, por la propia conexión de Meta. Los datos de Meta que se muestran en la pantalla de Puntuaciones solo se guardan en memoria.
 
 ## 10. Cambios en esta política
 Si cambia el tratamiento de datos de la aplicación (por ejemplo, una nueva función online), actualizaremos esta página y la fecha de entrada en vigor antes de que el cambio se publique. Los cambios importantes también se mencionarán en la ficha de la tienda o en las notas de la versión.
